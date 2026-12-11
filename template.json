@@ -5,7 +5,7 @@
   "owner": "adunext",
   "slug": "vibrant-poster",
   "website": "https://motiongit.com/@adunext/vibrant-poster",
-  "version": "2.7.18-alpha.18",
+  "version": "2.7.18-alpha.20",
   "technical": {
     "en": [
       "Declared runtime profile: adu-authored-unit/1.",
@@ -20,7 +20,7 @@
       "已声明时长随本期配音适配，最终节奏由包内制作计划确定，样片时长不是固定成片时长。"
     ]
   },
-  "checkedAt": "2026-12-06",
+  "checkedAt": "2026-12-11",
   "availability": "demo-only",
   "title": {
     "en": "Vibrant Poster · Narrated Explainer",
